@@ -5,12 +5,12 @@ export interface Task
 {
   id: number;
   title: string;
-  description: string;
-  category: string;
+  description?: string;
+  category?: string;
   priority: Priority;
   status: TaskStatus;
-  dueDate: string; // xxxx-xx-xx || y-m-d
-  allocateTime: number;
+  dueDate?: string; // xxxx-xx-xx || y-m-d
+  allocateTime?: number;
 }
 
 export type TaskFormData = Omit<Task, 'id'>;
