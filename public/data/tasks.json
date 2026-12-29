@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1, "title": "Finish database notes",
+    "description": "Summarise normalisation.", "category": "University",
+    "priority": "high", "status": "todo", "dueDate": "2027-01-04", "estimatedHours": 3
+  },
+  {
+    "id": 2, "title": "Buy groceries",
+    "description": "Milk, rice and vegetables.", "category": "Home",
+    "priority": "low", "status": "done", "dueDate": "2026-12-22", "estimatedHours": 1
+  },
+  {
+    "id": 3, "title": "Book dentist appointment",
+    "description": "Routine check-up.", "category": "Health",
+    "priority": "medium", "status": "todo", "dueDate": "2026-12-23", "estimatedHours": 0.5
+  },
+  {
+    "id": 4, "title": "Prepare CV",
+    "description": "Add recent projects.", "category": "Work",
+    "priority": "high", "status": "todo", "dueDate": "2027-01-15", "estimatedHours": 4
+  },
+  {
+    "id": 5, "title": "Call family",
+    "description": "Weekend catch-up.", "category": "Personal",
+    "priority": "medium", "status": "todo", "dueDate": "2027-01-02", "estimatedHours": 1
+  },
+  {
+    "id": 6, "title": "Revise React hooks",
+    "description": "useState and useEffect.", "category": "University",
+    "priority": "high", "status": "done", "dueDate": "2026-12-20", "estimatedHours": 2
+  },
+  {
+    "id": 7, "title": "Clean desk",
+    "description": "Sort cables and papers.", "category": "Home",
+    "priority": "low", "status": "todo", "dueDate": "2027-01-09", "estimatedHours": 1
+  },
+  {
+    "id": 8, "title": "Go for a run",
+    "description": "Easy 5 km.","category": "Health",
+    "priority": "low", "status": "todo", "dueDate": "2027-01-03", "estimatedHours": 1
+  },
+  {
+    "id": 9, "title": "Reply to supervisor",
+    "description": "Confirm meeting time.", "category": "Work",
+    "priority": "medium", "status": "todo", "dueDate": "2027-01-05", "estimatedHours": 0.5
+  },
+  {
+    "id": 10, "title": "Back up laptop",
+    "description": "Copy files to external drive.", "category": "Personal",
+    "priority": "medium", "status": "todo", "dueDate": "2027-01-12", "estimatedHours": 1.5
+  },
+  {
+    "id": 11, "title": "Plan study timetable",
+    "description": "Cover next term.", "category": "University",
+    "priority": "medium", "status": "todo", "dueDate": "2027-01-18", "estimatedHours": 2
+  },
+  {
+  "id": 12, "title": "Pay phone bill",
+  "description": "Monthly payment.", "category": "Home",
+  "priority": "high", "status": "todo", "dueDate": "2027-01-06", "estimatedHours": 0.5
+  }
+]
