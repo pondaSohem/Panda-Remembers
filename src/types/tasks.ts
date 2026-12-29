@@ -14,14 +14,3 @@ export interface Task
 }
 
 export type TaskFormData = Omit<Task, 'id'>;
-
-export interface TaskFormValues
-{
-  title: string;
-  description: string;
-  category: string;
-  priority: Priority;
-  status: TaskStatus;
-  dueDate: string;
-  allocateTime: number;
-}
